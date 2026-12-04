@@ -16,6 +16,9 @@ An interactive sales dashboard built in Excel using Power Query, Power Pivot and
 - Orders by hour (peak hours are 12-13 and 17-18)
 - Category slicer to filter everything
 
+## Data Model
+![Data Model](Model.png)
+
 ## Tools
 Excel, Power Query, Power Pivot, DAX (DISTINCTCOUNT for orders), PivotCharts, Slicers
 
